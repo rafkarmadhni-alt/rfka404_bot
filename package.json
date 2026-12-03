@@ -1,12 +1,12 @@
 {
-  "name": "ANGE PROJECT V2",
-  "version": "2.0",
-  "main": "Ange.js",
+  "name": "404CRASH V1",
+  "version": "1.0",
+  "main": "index.js",
   "scripts": {
-    "start": "node Ange.js"
+    "start": "node index.js"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "github:Badzz88/baileys",
+    "@whiskeysockets/baileys": "github:rfkaxyz/baileys",
     "moment": "^2.30.1",
     "axios": "^1.6.8",
     "chalk": "^4.1.2",
@@ -18,7 +18,7 @@
     "pino": "^9.6.0"
   },
   "keywords": [],
-  "author": "YOURXZW",
+  "author": "R4F404",
   "license": "ISC",
   "description": "Biarkan Orang Mencaci Kita, karna orang yang suka mencaci akan merasakan panasnya api"
 }
